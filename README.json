@@ -19,7 +19,7 @@
             "open_issues": 9,
             "owner": "addyosmani",
             "repo": "web-quality-skills",
-            "stars": 3144,
+            "stars": 3146,
             "topics": [
               "accessibility",
               "agent-skills",
@@ -49,7 +49,7 @@
             "open_issues": 9,
             "owner": "addyosmani",
             "repo": "web-quality-skills",
-            "stars": 3144,
+            "stars": 3146,
             "topics": [
               "accessibility",
               "agent-skills",
@@ -79,7 +79,7 @@
             "open_issues": 9,
             "owner": "addyosmani",
             "repo": "web-quality-skills",
-            "stars": 3144,
+            "stars": 3146,
             "topics": [
               "accessibility",
               "agent-skills",
@@ -109,7 +109,7 @@
             "open_issues": 9,
             "owner": "addyosmani",
             "repo": "web-quality-skills",
-            "stars": 3144,
+            "stars": 3146,
             "topics": [
               "accessibility",
               "agent-skills",
@@ -139,7 +139,7 @@
             "open_issues": 9,
             "owner": "addyosmani",
             "repo": "web-quality-skills",
-            "stars": 3144,
+            "stars": 3146,
             "topics": [
               "accessibility",
               "agent-skills",
@@ -196,7 +196,7 @@
             "open_issues": 98,
             "owner": "yandex",
             "repo": "yandex-tank",
-            "stars": 2598,
+            "stars": 2597,
             "topics": [
               "framework",
               "load-testing",
@@ -459,8 +459,8 @@
             "id": 121169275,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-27T02:22:20Z",
-            "open_issues": 36,
+            "last_commit": "2026-11-29T12:51:07Z",
+            "open_issues": 34,
             "owner": "relative-ci",
             "repo": "bundle-stats",
             "stars": 673,
@@ -532,7 +532,7 @@
             "open_issues": 23,
             "owner": "mrdoob",
             "repo": "stats.js",
-            "stars": 9160,
+            "stars": 9161,
             "topics": []
           },
           "first_seen": "2026-08-28T17:42:28.206Z"
@@ -844,7 +844,7 @@
             "open_issues": 39,
             "owner": "jsdelivr",
             "repo": "jsdelivr",
-            "stars": 6432,
+            "stars": 6434,
             "topics": [
               "cdn",
               "cdn-providers",
@@ -907,10 +907,10 @@
             "language": "JavaScript",
             "license": "Apache-2.0",
             "last_commit": "2026-11-25T13:52:47Z",
-            "open_issues": 432,
+            "open_issues": 441,
             "owner": "GoogleChrome",
             "repo": "lighthouse",
-            "stars": 31223,
+            "stars": 31232,
             "topics": [
               "audit",
               "best-practices",
@@ -940,7 +940,7 @@
             "open_issues": 21,
             "owner": "GoogleChrome",
             "repo": "web-vitals",
-            "stars": 8702,
+            "stars": 8703,
             "topics": []
           },
           "first_seen": "2026-08-28T17:42:28.206Z"
@@ -961,7 +961,7 @@
             "open_issues": 150,
             "owner": "GoogleChrome",
             "repo": "lighthouse-ci",
-            "stars": 7165,
+            "stars": 7166,
             "topics": [
               "lighthouse",
               "webperf"
@@ -1092,7 +1092,7 @@
             "id": 1940646,
             "language": "JavaScript",
             "license": "BSD-3-Clause",
-            "last_commit": "2026-11-28T09:56:13Z",
+            "last_commit": "2026-11-28T17:41:13Z",
             "open_issues": 9,
             "owner": "assetgraph",
             "repo": "assetgraph-sprite",
@@ -1211,11 +1211,11 @@
             "id": 12226786,
             "language": "JavaScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T20:32:47Z",
-            "open_issues": 130,
+            "last_commit": "2026-11-28T18:38:49Z",
+            "open_issues": 122,
             "owner": "lovell",
             "repo": "sharp",
-            "stars": 32874,
+            "stars": 32879,
             "topics": [
               "avif",
               "crop",
@@ -1275,7 +1275,7 @@
             "open_issues": 107,
             "owner": "mozilla",
             "repo": "mozjpeg",
-            "stars": 5749,
+            "stars": 5750,
             "topics": [
               "image-optimization",
               "jpeg-encoder",
@@ -1449,7 +1449,7 @@
             "open_issues": 20,
             "owner": "JayXon",
             "repo": "Leanify",
-            "stars": 853,
+            "stars": 852,
             "topics": [
               "compression",
               "data-uri",
@@ -1703,7 +1703,7 @@
             "open_issues": 42,
             "owner": "GoogleChromeLabs",
             "repo": "quicklink",
-            "stars": 11308,
+            "stars": 11309,
             "topics": [
               "performance",
               "prefetch",
@@ -1856,7 +1856,7 @@
             "open_issues": 13,
             "owner": "getify",
             "repo": "LABjs",
-            "stars": 2255,
+            "stars": 2254,
             "topics": [
               "performance",
               "script-loader"
@@ -2083,7 +2083,7 @@
             "open_issues": 72,
             "owner": "cloudflare",
             "repo": "telescope",
-            "stars": 310,
+            "stars": 309,
             "topics": []
           },
           "first_seen": "2026-08-28T17:42:28.206Z"
@@ -2214,7 +2214,7 @@
             "language": "JavaScript",
             "license": "NOASSERTION",
             "last_commit": "2026-11-20T18:14:39Z",
-            "open_issues": 404,
+            "open_issues": 405,
             "owner": "terser",
             "repo": "terser",
             "stars": 9368,
@@ -2806,7 +2806,7 @@
             "open_issues": 0,
             "owner": "bvaughn",
             "repo": "react-virtualized",
-            "stars": 27073,
+            "stars": 27074,
             "topics": [
               "grid",
               "list",
@@ -2865,7 +2865,7 @@
             "open_issues": 36,
             "owner": "addyosmani",
             "repo": "critical",
-            "stars": 10308,
+            "stars": 10309,
             "topics": [
               "critical-css",
               "critical-path-css",
@@ -2893,7 +2893,7 @@
             "open_issues": 10,
             "owner": "made-in-common",
             "repo": "fontaine",
-            "stars": 2025,
+            "stars": 2026,
             "topics": [
               "cls",
               "fonts",
@@ -2919,7 +2919,7 @@
             "open_issues": 6,
             "owner": "addyosmani",
             "repo": "tmi",
-            "stars": 1615,
+            "stars": 1616,
             "topics": []
           },
           "first_seen": "2026-08-28T17:42:28.206Z"
@@ -3009,7 +3009,7 @@
             "open_issues": 293,
             "owner": "svg",
             "repo": "svgo",
-            "stars": 22845,
+            "stars": 22846,
             "topics": [
               "cli",
               "hacktoberfest",
@@ -3148,7 +3148,7 @@
             "open_issues": 202,
             "owner": "wg",
             "repo": "wrk",
-            "stars": 40428,
+            "stars": 40427,
             "topics": []
           },
           "first_seen": "2026-08-28T17:42:28.206Z"
@@ -3380,7 +3380,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T14:31:06.897Z",
+    "last_updated": "2026-11-29T14:33:03.621Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of Web Performance Optimization. ",
@@ -3389,7 +3389,7 @@
       "language": null,
       "license": "MIT",
       "last_commit": "2026-10-16T03:50:58Z",
-      "open_issues": 74,
+      "open_issues": 75,
       "owner": "davidsonfellipe",
       "repo": "awesome-wpo",
       "stars": 9205,
